@@ -1,0 +1,21 @@
+{
+  "name": "tp2_dai",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/naosere/TP2_DAI#readme",
+  "bugs": {
+    "url": "https://github.com/naosere/TP2_DAI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naosere/TP2_DAI.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
